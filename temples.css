@@ -13,7 +13,7 @@ body.temple-detail-body {
   z-index: -1;
   background:
     linear-gradient(rgba(10, 5, 0, 0.68), rgba(10, 5, 0, 0.72)),
-    url("../images/temples-bg.jpg");
+    url("images/temples-bg.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -23,7 +23,7 @@ body.temple-detail-body {
   .temples-bg {
     background:
       linear-gradient(rgba(10, 5, 0, 0.62), rgba(10, 5, 0, 0.68)),
-      url("../images/temples-bg.jpg");
+      url("images/temples-bg.jpg");
     background-size: cover;
     background-position: center top;
   }

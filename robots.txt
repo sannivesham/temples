@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://temples.sannivesham.com/sitemap.xml

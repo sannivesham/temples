@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>పేజీ కనుగొనబడలేదు - దేవాలయాలు | Sannivesham</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/temples.css">
+  <script>
+    (function () {
+      var p = window.location.pathname || "/";
+      if (p.indexOf("/temples/") === 0) {
+        var rest = p.slice("/temples/".length);
+        window.location.replace("/" + rest + window.location.search + window.location.hash);
+      }
+    })();
+  </script>
+</head>
+<body class="temples-body">
+  <div class="temples-bg"></div>
+  <main style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
+    <div class="temples-title-box" style="max-width:600px;">
+      <h1>దేవాలయాలు</h1>
+      <p style="margin-bottom:24px;">మీరు వెతుకుతున్న పుట కనుగొనబడలేదు. దయచేసి దేవాలయాల ప్రధాన పుటకు వెళ్ళండి.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+        <a href="/" class="temple-back-btn" style="text-decoration:none;">🛕 అన్ని దేవాలయాలు</a>
+        <a href="https://sannivesham.com/" class="temple-back-btn" style="text-decoration:none;">🏠 సన్నివేశం హోమ్</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
